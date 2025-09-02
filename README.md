@@ -55,6 +55,10 @@ VITE_APPWRITE_DATABASE_ID=
 VITE_APPWRITE_COLLECTION_ID=
 ```
 
+---
+## 🚨 Credits
+Special thanks to Adrian Hajdin and the JSM community! 🙌
+
 ### 4. Start Development Server
 ```
 npm run dev

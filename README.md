@@ -38,8 +38,7 @@ Make sure you have installed:
 
 ### 1. Clone the Repository  
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/jay-li123/GooseFlicks.git
 ```
 
 ### 2. Install Dependencies  

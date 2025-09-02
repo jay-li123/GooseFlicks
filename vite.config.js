@@ -5,4 +5,9 @@ import tailwindcss from '@tailwindcss/vite'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  preview: {
+    allowedHosts: ['gooseflicks.onrender.com'],
+    port: process.env.PORT || 3000,
+    host: '0.0.0.0',
+  },
 })
